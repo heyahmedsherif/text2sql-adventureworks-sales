@@ -47,6 +47,10 @@ env/
 *.sqlite3
 chroma_db/
 
+# Exception: Allow AdventureWorks sample database
+!data/AdventureWorks-sqlite.db
+!data/AdventureWorks.db
+
 # MLflow
 mlruns/
 mlflow.db
